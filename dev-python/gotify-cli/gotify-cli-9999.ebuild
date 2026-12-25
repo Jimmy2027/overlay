@@ -4,11 +4,9 @@
 EAPI=8
 
 PYTHON_COMPAT=( python3_{10..14} )
-
-inherit distutils-r1
-inherit git-r3
-
 DISTUTILS_USE_PEP517=setuptools
+
+inherit distutils-r1 git-r3
 
 DESCRIPTION="A command line interface to send messages with gotify."
 HOMEPAGE="https://github.com/Jimmy2027/gotify_cli"
